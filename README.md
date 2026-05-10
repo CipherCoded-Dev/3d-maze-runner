@@ -127,10 +127,6 @@ ZEN-MAZE/
 
 ## 🌐 Live Demo
 
-## 🌐 Live Demo
-
-## 🌐 Live Demo
-
 [Play the Game](https://3d-maze-runner.vercel.app)
 
 
