@@ -81,17 +81,6 @@ npm run build
 
 ---
 
-## 🎯 Future Improvements
-
-- Multiplayer support
-- Better enemy AI
-- Sound effects and music
-- Mobile controls
-- Multiple difficulty levels
-- Procedural maze generation
-
----
-
 ## 📁 Project Structure
 
 ```text
@@ -101,7 +90,7 @@ ZEN-MAZE/
 │
 ├── src/
 │   ├── assets/
-│   │   └── hero.png
+│   │   └── mazegame.png
 │   │
 │   ├── components/
 │   │   ├── Enemy.jsx
